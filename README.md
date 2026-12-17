@@ -63,7 +63,9 @@ I enjoy turning ideas into working projects — learning as I build and improvin
   <img src="https://img.shields.io/github/stars/raphiphat8888/raphiphat8888?style=for-the-badge&logo=github&label=Stars&color=yellow&labelColor=0d1117" alt="GitHub stars" />
 </p>
 
-## Highlights
+## ✨ Moments & Highlights
+
+<p align="center"><sub>A few snapshots and memorable experiences</sub></p>
 
 <p align="center">
   <a href="./Untitled design.png">
@@ -73,6 +75,16 @@ I enjoy turning ideas into working projects — learning as I build and improvin
     <img width="48%" src="./Untitled design (2).png" alt="Photo highlight 2" />
   </a>
 </p>
+
+<p align="center"><sub>📷 Photo highlights</sub></p>
+
+<p align="center">
+  <a href="./Untitled design (5).png">
+    <img width="34%" src="./Untitled design (5).png" alt="Taking part in a university Open House activity" />
+  </a>
+</p>
+
+<p align="center"><strong>🎓 University Open House</strong><br /><sub>Taking part in an activity with a university</sub></p>
 
 ---
 
